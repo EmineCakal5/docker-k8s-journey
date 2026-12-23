@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+data/
+03-compose/secrets/db_password.txt
+.DS_Store
